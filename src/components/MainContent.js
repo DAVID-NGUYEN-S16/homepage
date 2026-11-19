@@ -4,7 +4,7 @@ import Section from './Section';
 import NewsItem from './NewsItem';
 
 const MainContent = ({ data }) => {
-  const { personal, researchIntro, research = [], news, publications, education, experiences } = data;
+  const { personal, researchIntro, research = [], opportunities, news, publications, education, experiences } = data;
 
   return (
     <main className={styles.mainContent}>
@@ -39,6 +39,9 @@ const MainContent = ({ data }) => {
                 ))}
               </ol>
             </>
+          )}
+          {opportunities && (
+            <p><strong>{opportunities}</strong></p>
           )}
         </div>
 
@@ -164,4 +167,3 @@ const MainContent = ({ data }) => {
 };
 
 export default MainContent;
-
