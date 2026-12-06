@@ -39,7 +39,7 @@
       "title": "AI Agents and Agentic Systems",
       "description": "tool-using agents for industrial fault diagnosis, with host-governed evidence",
       "publications": [
-        { "label": "Agentic4PDM (arXiv'26)", "url": "https://arxiv.org/abs/2610.17786" }
+        { "label": "Agentic4PDM (preprint)", "url": "https://arxiv.org/abs/2610.17786" }
       ]
     },
     {
